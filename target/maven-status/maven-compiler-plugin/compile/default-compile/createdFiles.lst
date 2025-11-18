@@ -1,0 +1,8 @@
+com/example/batch/config/BatchDataSourceConfig.class
+com/example/batch/config/BatchSchemaInitializer.class
+com/example/batch/model/Person.class
+com/example/batch/job/PersonJobConfig.class
+com/example/batch/repo/PersonRepository.class
+com/example/batch/config/AppDataSourceConfig.class
+com/example/batch/SpringBatchMultidbApplication.class
+com/example/batch/config/BatchConfig.class

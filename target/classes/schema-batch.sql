@@ -1,0 +1,1 @@
+-- minimal batch schema placeholder (real schema is created from Spring Batch script via initializer)

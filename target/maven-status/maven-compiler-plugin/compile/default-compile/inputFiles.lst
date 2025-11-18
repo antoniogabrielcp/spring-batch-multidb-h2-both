@@ -1,0 +1,8 @@
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/config/BatchDataSourceConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/job/PersonJobConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/config/AppDataSourceConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/model/Person.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/SpringBatchMultidbApplication.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/config/BatchConfig.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/repo/PersonRepository.java
+/Users/gabrielcarvalho/Documents/Projetos/spring-batch-multidb-h2-both/src/main/java/com/example/batch/config/BatchSchemaInitializer.java
